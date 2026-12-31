@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Test Ajouter Trajet</title>
+</head>
+<body>
+  <h3>Ajouter un trajet (Test)</h3>
+  <form action="http://localhost:8000/ajouter_trajet.php" method="POST">
+    <input type="number" name="conducteur_id" value="1" placeholder="Conducteur ID"><br><br>
+    <input type="text" name="lieu_depart" placeholder="Lieu de départ" required><br><br>
+    <input type="text" name="lieu_arrivee" placeholder="Lieu d'arrivée" required><br><br>
+    <input type="datetime-local" name="date_heure" required><br><br>
+    <input type="number" name="places_disponibles" value="3" placeholder="Places"><br><br>
+    <input type="number" step="0.01" name="prix" value="50" placeholder="Prix"><br><br>
+    <button type="submit">Ajouter</button>
+  </form>
+</body>
+</html>
